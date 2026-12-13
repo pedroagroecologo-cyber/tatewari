@@ -4,7 +4,9 @@ La sesión en la nube no llega a Ollama. Este plan sigue el trabajo en una sesi�
 de **Claude Code abierta en tu computadora**, dentro de la carpeta `tatewari`,
 donde sí están tus modelos. Antes de empezar, lee
 [CENAH_REVISION_DEL_PLAN.md](CENAH_REVISION_DEL_PLAN.md): ahí están las
-correcciones al plan y la verificación de hechos.
+correcciones al plan y la verificación de hechos. Después lee
+[CENAH_REVISION_INGE.md](CENAH_REVISION_INGE.md): recorta el alcance y
+**manda sobre este plan donde difieran**.
 
 ---
 
@@ -98,7 +100,8 @@ Al terminar cada paso: pruebas en verde, commit en la rama y push.
 
 Abre Claude Code en la carpeta `tatewari` y pega esto:
 
-> Lee `AGENTS.md`, `docs/CENAH_REVISION_DEL_PLAN.md` y `docs/CENAH_PLAN_LOCAL.md`.
+> Lee `AGENTS.md`, `docs/CENAH_REVISION_DEL_PLAN.md`, `docs/CENAH_REVISION_INGE.md`
+> y `docs/CENAH_PLAN_LOCAL.md`.
 > Estamos en la rama `claude/pensive-galileo-bvmot5`. Haz el paso 0 y el paso 1
 > del plan local: explora qué modelos de Ollama tengo y cuánta VRAM hay, y dame
 > la tabla. No cambies código todavía.
