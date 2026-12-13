@@ -851,9 +851,9 @@ La **URL literal es obligatoria**. Sin la cadena exacta que se envió, la
 búsqueda no se puede repetir y la revisión deja de ser sistemática
 (AGENTS.md, regla 3).
 
-> El CSV se escribe en UTF-8 sin BOM. Excel en Windows abre esos archivos con
-> la página de códigos local y destroza los acentos: hay que importarlo
-> eligiendo UTF-8, o abrirlo con LibreOffice, que lo detecta solo.
+> El CSV se escribe en UTF-8 **con BOM** (`utf-8-sig`), la única excepción que
+> autoriza AGENTS.md. Sin el BOM, Excel en Windows lo abriría con la página de
+> códigos local y destrozaría los acentos; con él, se abre bien con doble clic.
 
 ---
 

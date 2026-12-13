@@ -49,6 +49,15 @@ Permitido: **OpenAlex, Crossref, Unpaywall, arXiv, PMC**.
 Para sugerir términos del protocolo (nunca para buscar artículos ni bajar
 textos): los tesauros abiertos **AGROVOC** (FAO) y **Wikidata**.
 
+Para el censo de legislación hídrica (CENAH), además: las **publicaciones
+oficiales del Estado mexicano** en sus sitios oficiales (DOF, SIDOF, Cámara de
+Diputados, Orden Jurídico Nacional, periódicos oficiales de las entidades,
+gacetas municipales), los **catálogos oficiales** (INEGI, CONAGUA, PLATIICA,
+SCJN) y **FAOLEX**. Se descarga respetando `robots.txt`, los términos de uso y
+un ritmo de peticiones moderado, y Tatewari se identifica siempre como Tatewari.
+Lo que no esté publicado en abierto se pide por transparencia; nunca se obtiene
+rodeando un control de acceso.
+
 Prohibido: **Sci-Hub**, raspar **Google Scholar**, raspar **ResearchGate**,
 y cualquier técnica para **eludir un muro de pago**. Si un texto completo no
 está disponible legalmente, se marca como no disponible y se sigue adelante.
