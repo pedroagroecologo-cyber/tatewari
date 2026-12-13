@@ -34,7 +34,7 @@ la regla es una lista cerrada y AGENTS.md dice que ningún encargo la relaja: la
 sección de fuentes jurídicas oficiales. Es el mismo punto en el que se detuvo
 `PROPUESTA_BIBLIOTECA.md` (§7) con Semantic Scholar y DOAJ.
 
-Texto propuesto para la regla 5 (a decidir; **no está aplicado**):
+**Resuelto el 2026-12-13:** la persona responsable decidió que el censo va en Tatewari, y la regla 5 se amplió con este texto:
 
 > Para el módulo jurídico (CENAH): publicaciones oficiales del Estado mexicano
 > en sus sitios oficiales (DOF, SIDOF, Cámara de Diputados, Orden Jurídico
